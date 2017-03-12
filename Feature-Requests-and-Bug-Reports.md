@@ -1,4 +1,3 @@
-# Feature Requests and Bug Reports
 Every piece of software has some kind of bugs and misses some kind of features.
 
 While developing Derin Ground, I tried to test it as much as I can. I packaged it for VR platforms, Windows, Mac, Android etc. but meanwhile I might have overlooked some bugs. If you spot any bugs, go to Issues section of this GitHub repository and post it there, with details if you can.
