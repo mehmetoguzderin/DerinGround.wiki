@@ -28,3 +28,4 @@ Derin Ground is an easy to use dynamic ground toolkit for Unreal Engine 4. This 
 * 5 C++ Components with Blueprint compatibility
 * 2 Material Functions
 * 4 Guide Videos
+* 1024 Derin Ground Planes work in 80-200 FPS on i7-4790 and GTX 780
