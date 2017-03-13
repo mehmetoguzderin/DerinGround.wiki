@@ -1,7 +1,7 @@
 ### If you want your guide or tutorial to be featured here, post an issue.
 
 
-Main Video: [Link will be here once uploaded](https://)
+Main Video: [Link will be here once uploaded](https://www.youtube.com/watch?v=4nJ88iekiP4)
 
 **Getting Started with Derin Ground - Mehmet Oğuz Derin**
 
