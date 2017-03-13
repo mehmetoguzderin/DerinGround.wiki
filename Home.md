@@ -18,7 +18,8 @@ Derin Ground is an easy to use dynamic ground toolkit for Unreal Engine 4. This 
 
 ***
 
-<img src="https://github.com/OguzDerin/DerinGround/blob/master/docs/img/marketplace/Screenshot02.png" width="64%">
+<img src="https://github.com/OguzDerin/DerinGround/blob/master/docs/img/marketplace/Screenshot02.png" width="45%">
+<img src="https://github.com/OguzDerin/DerinGround/blob/master/docs/img/marketplace/Screenshot05.png" width="45%">
 
 **Contents**
 * 1 Example Map
